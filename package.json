@@ -32,7 +32,7 @@
     "cookie-store": "^3.0.0",
     "cookies-next": "^4.1.1",
     "dotenv": "^16.3.1",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "hark": "^1.2.3",
     "lucide-react": "^0.363.0",
     "marked": "^11.2.0",
