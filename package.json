@@ -36,7 +36,7 @@
     "hark": "^1.2.3",
     "lucide-react": "^0.363.0",
     "marked": "^11.2.0",
-    "next": "^14.2.3",
+    "next": "^16.1.6",
     "next-seo": "^6.4.0",
     "next-themes": "^0.3.0",
     "openai": "^4.0.0",
